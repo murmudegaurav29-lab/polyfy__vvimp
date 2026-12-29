@@ -444,6 +444,167 @@
     </div>
   </section>
 
+  <!-- Student Testimonials Carousel -->
+  <section id="testimonials" class="border-t border-slate-200 bg-slate-50 py-14">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="flex items-center justify-between gap-4 mb-6">
+        <div>
+          <span class="inline-block rounded-md bg-amber-100 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-amber-800">5.0 &#9733; Verified Feedback</span>
+          <h2 class="mt-2 text-2xl font-extrabold text-slate-900 sm:text-3xl">Student Testimonials</h2>
+        </div>
+        <div class="hidden sm:flex items-center gap-2">
+          <button id="revPrevBtn" type="button" aria-label="Previous review" class="flex h-9 w-9 items-center justify-center rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 font-bold">&larr;</button>
+          <button id="revNextBtn" type="button" aria-label="Next review" class="flex h-9 w-9 items-center justify-center rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-slate-100 font-bold">&rarr;</button>
+        </div>
+      </div>
+
+      <div id="testimonialsViewport" class="overflow-hidden w-full pb-3">
+        <div id="testimonialsTrack" class="flex gap-4 will-change-transform" style="transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);">
+          <article class="snap-start shrink-0 w-[85vw] max-w-[330px] sm:w-[340px] rounded-2xl border border-slate-200 bg-white p-5 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="text-4xl font-black leading-none text-indigo-500/80 select-none">&ldquo;</div>
+              <div class="mt-2 flex items-center gap-3">
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-indigo-100 text-indigo-700 text-sm font-black">R</div>
+                <div>
+                  <div class="text-sm font-extrabold text-slate-900">Raj</div>
+                  <div class="flex items-center gap-0.5 text-amber-400 text-sm leading-none" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                </div>
+              </div>
+              <p class="review-text mt-3 text-[13px] leading-relaxed text-slate-600">My experience with POLYFY HUB has been excellent! The study materials are well-organized, easy to understand, and very helpful for exam preparation. The website is...</p>
+            </div>
+            <button type="button" class="review-toggle mt-2 text-xs font-bold text-indigo-600 hover:text-indigo-800" data-expanded="0" data-short="My experience with POLYFY HUB has been excellent! The study materials are well-organized, easy to understand, and very helpful for exam preparation. The website is..." data-full="My experience with POLYFY HUB has been excellent! The study materials are well-organized, easy to understand, and very helpful for exam preparation. The website is also user-friendly and has an attractive design. It's a great initiative for diploma students. Keep up the good work and continue providing quality educational resources. Best wishes to Team POLYFY HUB!">Read More</button>
+          </article>
+          <article class="snap-start shrink-0 w-[85vw] max-w-[330px] sm:w-[340px] rounded-2xl border border-slate-200 bg-white p-5 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="text-4xl font-black leading-none text-indigo-500/80 select-none">&ldquo;</div>
+              <div class="mt-2 flex items-center gap-3">
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-amber-100 text-amber-800 text-sm font-black">P</div>
+                <div>
+                  <div class="text-sm font-extrabold text-slate-900">Punam</div>
+                  <div class="flex items-center gap-0.5 text-amber-400 text-sm leading-none" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                </div>
+              </div>
+              <p class="review-text mt-3 text-[13px] leading-relaxed text-slate-600">I had a really good experience with POLYFY HUB. The study material is easy to understand and helpful for exam preparation. Everything is well-organized, and the...</p>
+            </div>
+            <button type="button" class="review-toggle mt-2 text-xs font-bold text-indigo-600 hover:text-indigo-800" data-expanded="0" data-short="I had a really good experience with POLYFY HUB. The study material is easy to understand and helpful for exam preparation. Everything is well-organized, and the..." data-full="I had a really good experience with POLYFY HUB. The study material is easy to understand and helpful for exam preparation. Everything is well-organized, and the website is also simple to use. It's really helpful for diploma students. Keep up the good work!">Read More</button>
+          </article>
+          <article class="snap-start shrink-0 w-[85vw] max-w-[330px] sm:w-[340px] rounded-2xl border border-slate-200 bg-white p-5 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="text-4xl font-black leading-none text-indigo-500/80 select-none">&ldquo;</div>
+              <div class="mt-2 flex items-center gap-3">
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-emerald-700 text-sm font-black">R</div>
+                <div>
+                  <div class="text-sm font-extrabold text-slate-900">Rutuja</div>
+                  <div class="flex items-center gap-0.5 text-amber-400 text-sm leading-none" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                </div>
+              </div>
+              <p class="review-text mt-3 text-[13px] leading-relaxed text-slate-600">As a student, I find POLYFY HUB really useful, especially during exam preparation. The notes are easy to understand and help me revise topics without wasting too...</p>
+            </div>
+            <button type="button" class="review-toggle mt-2 text-xs font-bold text-indigo-600 hover:text-indigo-800" data-expanded="0" data-short="As a student, I find POLYFY HUB really useful, especially during exam preparation. The notes are easy to understand and help me revise topics without wasting too..." data-full="As a student, I find POLYFY HUB really useful, especially during exam preparation. The notes are easy to understand and help me revise topics without wasting too much time. It's also convenient to find all the study material in one place. It genuinely makes studying a bit easier. Thanks to the team for creating such a helpful platform!">Read More</button>
+          </article>
+          <article class="snap-start shrink-0 w-[85vw] max-w-[330px] sm:w-[340px] rounded-2xl border border-slate-200 bg-white p-5 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="text-4xl font-black leading-none text-indigo-500/80 select-none">&ldquo;</div>
+              <div class="mt-2 flex items-center gap-3">
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-sky-100 text-sky-700 text-sm font-black">R</div>
+                <div>
+                  <div class="text-sm font-extrabold text-slate-900">Rajkumar Chaugule</div>
+                  <div class="flex items-center gap-0.5 text-amber-400 text-sm leading-none" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                </div>
+              </div>
+              <p class="review-text mt-3 text-[13px] leading-relaxed text-slate-600">As a student, I find POLYFY HUB really helpful, especially during exams. The notes are simple, easy to understand, and make revision much easier. Having all the...</p>
+            </div>
+            <button type="button" class="review-toggle mt-2 text-xs font-bold text-indigo-600 hover:text-indigo-800" data-expanded="0" data-short="As a student, I find POLYFY HUB really helpful, especially during exams. The notes are simple, easy to understand, and make revision much easier. Having all the..." data-full="As a student, I find POLYFY HUB really helpful, especially during exams. The notes are simple, easy to understand, and make revision much easier. Having all the study material in one place saves a lot of time. I would definitely recommend POLYFY HUB to other diploma students who are looking for useful study resources and want to prepare better for their exams. Really appreciate the team's efforts. Keep it up!">Read More</button>
+          </article>
+          <article class="snap-start shrink-0 w-[85vw] max-w-[330px] sm:w-[340px] rounded-2xl border border-slate-200 bg-white p-5 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="text-4xl font-black leading-none text-indigo-500/80 select-none">&ldquo;</div>
+              <div class="mt-2 flex items-center gap-3">
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-rose-100 text-rose-700 text-sm font-black">A</div>
+                <div>
+                  <div class="text-sm font-extrabold text-slate-900">Adil Patel</div>
+                  <div class="flex items-center gap-0.5 text-amber-400 text-sm leading-none" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                </div>
+              </div>
+              <p class="review-text mt-3 text-[13px] leading-relaxed text-slate-600">As a diploma student, I find POLYFY HUB really useful for my studies. The notes are easy to understand and cover important topics, which makes exam preparation and...</p>
+            </div>
+            <button type="button" class="review-toggle mt-2 text-xs font-bold text-indigo-600 hover:text-indigo-800" data-expanded="0" data-short="As a diploma student, I find POLYFY HUB really useful for my studies. The notes are easy to understand and cover important topics, which makes exam preparation and..." data-full="As a diploma student, I find POLYFY HUB really useful for my studies. The notes are easy to understand and cover important topics, which makes exam preparation and last-minute revision much easier. I don't have to waste time searching for study materials from different sources because everything is available in one place. It also helps me understand concepts better and study more efficiently. I would definitely recommend POLYFY HUB to other diploma students. It's worth checking out! Keep up the great work!">Read More</button>
+          </article>
+          <article class="snap-start shrink-0 w-[85vw] max-w-[330px] sm:w-[340px] rounded-2xl border border-slate-200 bg-white p-5 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="text-4xl font-black leading-none text-indigo-500/80 select-none">&ldquo;</div>
+              <div class="mt-2 flex items-center gap-3">
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-indigo-100 text-indigo-700 text-sm font-black">R</div>
+                <div>
+                  <div class="text-sm font-extrabold text-slate-900">Ram Shelake</div>
+                  <div class="flex items-center gap-0.5 text-amber-400 text-sm leading-none" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                </div>
+              </div>
+              <p class="review-text mt-3 text-[13px] leading-relaxed text-slate-600">As a diploma student, I find POLYFY HUB very helpful, especially when it comes to exam preparation. The study materials are easy to understand and cover important...</p>
+            </div>
+            <button type="button" class="review-toggle mt-2 text-xs font-bold text-indigo-600 hover:text-indigo-800" data-expanded="0" data-short="As a diploma student, I find POLYFY HUB very helpful, especially when it comes to exam preparation. The study materials are easy to understand and cover important..." data-full="As a diploma student, I find POLYFY HUB very helpful, especially when it comes to exam preparation. The study materials are easy to understand and cover important topics that help with revision before exams. Having everything in one place saves time and makes it easier to prepare without searching through different sources. It's especially useful for quick revision and understanding difficult topics. I would definitely recommend POLYFY HUB to other diploma students who want to make their exam preparation easier and more organized. Great work by the team!">Read More</button>
+          </article>
+          <article class="snap-start shrink-0 w-[85vw] max-w-[330px] sm:w-[340px] rounded-2xl border border-slate-200 bg-white p-5 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="text-4xl font-black leading-none text-indigo-500/80 select-none">&ldquo;</div>
+              <div class="mt-2 flex items-center gap-3">
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-amber-100 text-amber-800 text-sm font-black">P</div>
+                <div>
+                  <div class="text-sm font-extrabold text-slate-900">Pavan More</div>
+                  <div class="flex items-center gap-0.5 text-amber-400 text-sm leading-none" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                </div>
+              </div>
+              <p class="review-text mt-3 text-[13px] leading-relaxed text-slate-600">POLYFY HUB is really helpful for diploma students! The notes are easy to understand and cover important exam topics. It makes revision easier, saves time, and helps...</p>
+            </div>
+            <button type="button" class="review-toggle mt-2 text-xs font-bold text-indigo-600 hover:text-indigo-800" data-expanded="0" data-short="POLYFY HUB is really helpful for diploma students! The notes are easy to understand and cover important exam topics. It makes revision easier, saves time, and helps..." data-full="POLYFY HUB is really helpful for diploma students! The notes are easy to understand and cover important exam topics. It makes revision easier, saves time, and helps with better exam preparation. Definitely recommend it to other diploma students!">Read More</button>
+          </article>
+          <article class="snap-start shrink-0 w-[85vw] max-w-[330px] sm:w-[340px] rounded-2xl border border-slate-200 bg-white p-5 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="text-4xl font-black leading-none text-indigo-500/80 select-none">&ldquo;</div>
+              <div class="mt-2 flex items-center gap-3">
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-emerald-700 text-sm font-black">P</div>
+                <div>
+                  <div class="text-sm font-extrabold text-slate-900">Pranjal Gore</div>
+                  <div class="flex items-center gap-0.5 text-amber-400 text-sm leading-none" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                </div>
+              </div>
+              <p class="review-text mt-3 text-[13px] leading-relaxed text-slate-600">Really helpful platform for diploma students! The study material is easy to understand and makes exam preparation much easier. Saves time, helps with quick...</p>
+            </div>
+            <button type="button" class="review-toggle mt-2 text-xs font-bold text-indigo-600 hover:text-indigo-800" data-expanded="0" data-short="Really helpful platform for diploma students! The study material is easy to understand and makes exam preparation much easier. Saves time, helps with quick..." data-full="Really helpful platform for diploma students! The study material is easy to understand and makes exam preparation much easier. Saves time, helps with quick revision, and keeps everything in one place. Definitely worth trying!">Read More</button>
+          </article>
+          <article class="snap-start shrink-0 w-[85vw] max-w-[330px] sm:w-[340px] rounded-2xl border border-slate-200 bg-white p-5 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="text-4xl font-black leading-none text-indigo-500/80 select-none">&ldquo;</div>
+              <div class="mt-2 flex items-center gap-3">
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-sky-100 text-sky-700 text-sm font-black">N</div>
+                <div>
+                  <div class="text-sm font-extrabold text-slate-900">Neha Jaiswal</div>
+                  <div class="flex items-center gap-0.5 text-amber-400 text-sm leading-none" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                </div>
+              </div>
+              <p class="review-text mt-3 text-[13px] leading-relaxed text-slate-600">Very helpful for diploma students. The notes are simple, easy to understand, and useful for exam preparation. Definitely recommend POLYFY HUB!</p>
+            </div>
+            
+          </article>
+          <article class="snap-start shrink-0 w-[85vw] max-w-[330px] sm:w-[340px] rounded-2xl border border-slate-200 bg-white p-5 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="text-4xl font-black leading-none text-indigo-500/80 select-none">&ldquo;</div>
+              <div class="mt-2 flex items-center gap-3">
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-rose-100 text-rose-700 text-sm font-black">S</div>
+                <div>
+                  <div class="text-sm font-extrabold text-slate-900">Shravani Kale</div>
+                  <div class="flex items-center gap-0.5 text-amber-400 text-sm leading-none" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                </div>
+              </div>
+              <p class="review-text mt-3 text-[13px] leading-relaxed text-slate-600">Very helpful for diploma students! The notes are easy to understand and make last-minute exam revision much easier. Saves time and helps us prepare better....</p>
+            </div>
+            <button type="button" class="review-toggle mt-2 text-xs font-bold text-indigo-600 hover:text-indigo-800" data-expanded="0" data-short="Very helpful for diploma students! The notes are easy to understand and make last-minute exam revision much easier. Saves time and helps us prepare better...." data-full="Very helpful for diploma students! The notes are easy to understand and make last-minute exam revision much easier. Saves time and helps us prepare better. Definitely recommend POLYFY HUB!">Read More</button>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Footer (Original Clean White & Indigo Structured Layout) -->
   <footer class="border-t border-slate-800 bg-slate-950 pt-12 pb-24 sm:pb-10 text-slate-300">
     <div class="mx-auto max-w-6xl px-4 sm:px-6">
@@ -12419,6 +12580,98 @@
     applyUrlFiltersOnLoad(false);
     initFirebaseCatalog();
     showPostPaymentBillIfPaid();
+  </script>
+  <script>
+    (function() {
+      const track = document.getElementById('testimonialsTrack');
+      const viewport = document.getElementById('testimonialsViewport');
+      if (!track || !viewport) return;
+
+      const cards = Array.from(track.querySelectorAll('article'));
+      if (cards.length === 0) return;
+
+      let currentIdx = 0;
+      let paused = false;
+      let timer = null;
+
+      function getStepWidth() {
+        const first = cards[0];
+        if (!first) return 340;
+        const style = window.getComputedStyle(track);
+        const gap = parseFloat(style.gap || style.columnGap || '16') || 16;
+        return first.getBoundingClientRect().width + gap;
+      }
+
+      function maxIndex() {
+        const step = getStepWidth();
+        const visible = Math.max(1, Math.floor(viewport.getBoundingClientRect().width / step));
+        return Math.max(0, cards.length - visible);
+      }
+
+      function goTo(idx) {
+        const max = maxIndex();
+        if (idx > max) currentIdx = 0;
+        else if (idx < 0) currentIdx = max;
+        else currentIdx = idx;
+        const offset = Math.round(currentIdx * getStepWidth());
+        track.style.transform = `translate3d(-${offset}px, 0, 0)`;
+      }
+
+      function startAuto() {
+        stopAuto();
+        timer = setInterval(() => {
+          if (!paused) goTo(currentIdx + 1);
+        }, 2400);
+      }
+
+      function stopAuto() {
+        if (timer) { clearInterval(timer); timer = null; }
+      }
+
+      // Read More / Show Less toggle (pause auto-slide while reading!)
+      track.addEventListener('click', (e) => {
+        const btn = e.target.closest('.review-toggle');
+        if (!btn) return;
+        const p = btn.closest('article').querySelector('.review-text');
+        const expanded = btn.getAttribute('data-expanded') === '1';
+        if (expanded) {
+          p.textContent = btn.getAttribute('data-short');
+          btn.textContent = 'Read More';
+          btn.setAttribute('data-expanded', '0');
+          paused = false;
+        } else {
+          p.textContent = btn.getAttribute('data-full');
+          btn.textContent = 'Show Less';
+          btn.setAttribute('data-expanded', '1');
+          paused = true;
+        }
+      });
+
+      const prevBtn = document.getElementById('revPrevBtn');
+      const nextBtn = document.getElementById('revNextBtn');
+      if (prevBtn) prevBtn.addEventListener('click', () => { goTo(currentIdx - 1); startAuto(); });
+      if (nextBtn) nextBtn.addEventListener('click', () => { goTo(currentIdx + 1); startAuto(); });
+
+      // Touch swipe support on mobile
+      let startX = 0;
+      viewport.addEventListener('touchstart', (e) => {
+        paused = true;
+        startX = e.touches[0].clientX;
+      }, { passive: true });
+      viewport.addEventListener('touchend', (e) => {
+        const dx = e.changedTouches[0].clientX - startX;
+        if (Math.abs(dx) > 40) goTo(currentIdx + (dx < 0 ? 1 : -1));
+        setTimeout(() => { paused = false; }, 1800);
+      }, { passive: true });
+
+      viewport.addEventListener('mouseenter', () => { paused = true; });
+      viewport.addEventListener('mouseleave', () => { paused = false; });
+      window.addEventListener('resize', () => goTo(currentIdx));
+
+      // Trigger first visible slide shortly after load, then every 2.4s
+      setTimeout(() => { if (!paused) goTo(currentIdx + 1); }, 1200);
+      startAuto();
+    })();
   </script>
 </body>
 </html>
